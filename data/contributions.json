@@ -1,17 +1,17 @@
 {
   "username": "pguilheerme",
-  "generated_at": "2026-12-25T13:41:44Z",
+  "generated_at": "2026-12-26T12:57:46Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
-  "total_contributions": 505,
-  "active_days": 148,
+  "total_contributions": 506,
+  "active_days": 149,
   "avg_per_active_day": 3.4,
   "current_streak": {
-    "length": 35,
+    "length": 36,
     "start": "2026-11-20",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "longest_streak": {
     "length": 59,
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 43
+      "total": 44
     }
   ],
   "days": [
@@ -1555,6 +1555,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0
     }
   ]
